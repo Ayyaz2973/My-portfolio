@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayyaz Haider | SAP Functional Consultant – PM, MM, PS, S/4HANA</title>
+<meta name="description" content="Senior SAP Functional Consultant with 17 years expertise in PM, MM, PS & S/4HANA migration. Available for remote freelance contracts worldwide.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0e1b2a;
+  --paper: #f5f0e8;
+  --cream: #ede8dc;
+  --blue: #1a4f8a;
+  --blue-light: #2563b0;
+  --gold: #c8922a;
+  --gold-light: #e8a83a;
+  --rust: #b84c2a;
+  --text: #2a3a4a;
+  --muted: #6a7a8a;
+  --white: #ffffff;
+  --border: rgba(26,79,138,0.15);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(245,240,232,0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 0 40px;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+  text-decoration: none;
+}
+.nav-logo span { color: var(--blue); }
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--blue); }
+.nav-cta {
+  background: var(--blue);
+  color: var(--white) !important;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: var(--blue-light) !important; color: var(--white) !important; }
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  padding: 120px 40px 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(26,79,138,0.08);
+  border: 1px solid rgba(26,79,138,0.2);
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 3px;
+  margin-bottom: 24px;
+}
+.eyebrow-dot {
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.hero-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(42px, 4.5vw, 62px);
+  line-height: 1.08;
+  color: var(--ink);
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--blue);
+}
+.hero-title .underline {
+  position: relative;
+  display: inline-block;
+}
+.hero-title .underline::after {
+  content: '';
+  position: absolute;
+  bottom: 2px; left: 0; right: 0;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+.hero-desc {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--muted);
+  font-weight: 300;
+  margin-bottom: 36px;
+  max-width: 480px;
+}
+
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; }
+
+.btn-primary {
+  background: var(--blue);
+  color: var(--white);
+  padding: 14px 28px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 8px;
+  box-shadow: 0 4px 16px rgba(26,79,138,0.3);
+}
+.btn-primary:hover {
+  background: var(--blue-light);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(26,79,138,0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--blue);
+  padding: 14px 28px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid var(--blue);
+  transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 8px;
+}
+.btn-secondary:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.hero-stat-num {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  color: var(--ink);
+  line-height: 1;
+}
+.hero-stat-num span { color: var(--gold); }
+.hero-stat-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+/* HERO RIGHT */
+.hero-right { position: relative; }
+.hero-card-main {
+  background: var(--ink);
+  border-radius: 12px;
+  padding: 36px;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+.hero-card-main::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(200,146,42,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-card-main::after {
+  content: '';
+  position: absolute;
+  bottom: -40px; left: -40px;
+  width: 160px; height: 160px;
+  background: radial-gradient(circle, rgba(26,79,138,0.4) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.hero-photo-wrap {
+  display: flex; align-items: center; gap: 16px;
+  margin-bottom: 24px;
+  position: relative; z-index: 1;
+}
+.hero-photo {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: var(--blue);
+  border: 3px solid var(--gold);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--white);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.hero-photo-info h3 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+.hero-photo-info p { font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+
+.avail-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: rgba(0,200,100,0.15);
+  border: 1px solid rgba(0,200,100,0.3);
+  color: #4ade80;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  position: relative; z-index: 1;
+}
+.avail-dot { width: 6px; height: 6px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+
+.module-list { position: relative; z-index: 1; }
+.module-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 13px;
+}
+.module-item:last-child { border-bottom: none; }
+.module-icon {
+  width: 28px; height: 28px;
+  background: rgba(26,79,138,0.5);
+  border-radius: 4px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+.module-name { font-weight: 500; flex: 1; }
+.module-badge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.mb-hot { background: rgba(200,146,42,0.25); color: var(--gold-light); }
+.mb-s4 { background: rgba(26,79,138,0.4); color: #7ab3e8; }
+
+.floating-card {
+  position: absolute;
+  background: var(--white);
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 8px 32px rgba(14,27,42,0.15);
+  font-size: 12px;
+}
+.fc-top {
+  top: -20px; right: -20px;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap;
+}
+.fc-bottom {
+  bottom: -16px; left: -16px;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap;
+}
+.fc-icon { font-size: 18px; }
+.fc-text strong { display: block; font-weight: 700; color: var(--ink); font-size: 13px; }
+.fc-text span { color: var(--muted); font-size: 11px; }
+
+/* ── SECTION SHARED ── */
+section { padding: 80px 40px; }
+.container { max-width: 1100px; margin: 0 auto; }
+
+.section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(32px, 3.5vw, 44px);
+  color: var(--ink);
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  margin-bottom: 16px;
+}
+.section-desc {
+  font-size: 15px;
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.75;
+  max-width: 560px;
+}
+
+/* ── URGENCY BANNER ── */
+#urgency {
+  background: var(--ink);
+  padding: 28px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+#urgency::before {
+  content: '2027';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Syne', sans-serif;
+  font-size: 160px;
+  font-weight: 800;
+  color: rgba(255,255,255,0.03);
+  pointer-events: none;
+  white-space: nowrap;
+}
+.urgency-inner {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  position: relative;
+}
+.urgency-icon { font-size: 32px; }
+.urgency-text { flex: 1; min-width: 280px; text-align: left; }
+.urgency-text strong {
+  display: block;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+.urgency-text p { font-size: 13px; color: rgba(255,255,255,0.6); line-height: 1.5; }
+.urgency-pill {
+  background: var(--gold);
+  color: var(--ink);
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+/* ── SERVICES ── */
+#services { background: var(--cream); }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+.service-card {
+  background: var(--white);
+  border-radius: 10px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  transition: all 0.25s;
+  position: relative;
+  overflow: hidden;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(14,27,42,0.12);
+  border-color: var(--blue);
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--gold));
+  transform: scaleX(0);
+  transition: transform 0.3s;
+  transform-origin: left;
+}
+.service-card:hover::before { transform: scaleX(1); }
+.service-emoji { font-size: 32px; margin-bottom: 16px; }
+.service-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.service-desc { font-size: 13px; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+.service-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.stag {
+  background: rgba(26,79,138,0.08);
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.3px;
+}
+
+/* ── ACHIEVEMENTS ── */
+#achievements { background: var(--paper); }
+.achievements-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-top: 48px;
+}
+.achievement-list { display: flex; flex-direction: column; gap: 16px; }
+.achievement-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 20px;
+  background: var(--white);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+.achievement-item:hover { border-color: var(--gold); }
+.ach-icon {
+  width: 40px; height: 40px;
+  background: rgba(200,146,42,0.12);
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+.ach-title { font-weight: 600; font-size: 14px; color: var(--ink); margin-bottom: 4px; }
+.ach-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.numbers-panel {
+  background: var(--ink);
+  border-radius: 14px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.number-item { text-align: center; }
+.number-big {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 48px;
+  color: var(--white);
+  line-height: 1;
+}
+.number-big span { color: var(--gold); }
+.number-label { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 6px; line-height: 1.4; text-align: center; }
+
+/* ── MODULES ── */
+#modules { background: var(--cream); }
+.modules-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+}
+.module-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  transition: all 0.2s;
+}
+.module-card:hover {
+  border-color: var(--blue);
+  box-shadow: 0 8px 24px rgba(26,79,138,0.1);
+}
+.module-header {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 14px;
+}
+.module-abbr {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--blue);
+  background: rgba(26,79,138,0.08);
+  padding: 6px 10px;
+  border-radius: 6px;
+  line-height: 1;
+}
+.module-full { font-weight: 600; font-size: 14px; color: var(--ink); }
+.module-bullets { list-style: none; }
+.module-bullets li {
+  font-size: 13px;
+  color: var(--muted);
+  padding: 4px 0;
+  padding-left: 14px;
+  position: relative;
+  line-height: 1.5;
+}
+.module-bullets li::before {
+  content: '→';
+  position: absolute; left: 0;
+  color: var(--gold);
+  font-size: 11px;
+}
+
+/* ── CERTIFICATIONS ── */
+#certifications { background: var(--paper); }
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+}
+.cert-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: all 0.2s;
+}
+.cert-card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(200,146,42,0.1); }
+.cert-icon {
+  width: 44px; height: 44px;
+  background: var(--blue);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.cert-name { font-weight: 600; font-size: 14px; color: var(--ink); margin-bottom: 4px; }
+.cert-issuer { font-size: 12px; color: var(--blue); font-weight: 500; margin-bottom: 4px; }
+.cert-year { font-size: 11px; color: var(--muted); }
+
+/* ── CONTACT ── */
+#contact { background: var(--ink); }
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.contact-left .section-title { color: var(--white); }
+.contact-left .section-desc { color: rgba(255,255,255,0.55); }
+.contact-methods { display: flex; flex-direction: column; gap: 12px; margin-top: 32px; }
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+  text-decoration: none;
+  padding: 12px 16px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: all 0.2s;
+}
+.contact-method:hover { background: rgba(26,79,138,0.3); border-color: var(--blue); color: var(--white); }
+.cm-icon { font-size: 18px; width: 24px; text-align: center; }
+.contact-form {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 36px;
+}
+.form-title {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--ink);
+  margin-bottom: 24px;
+}
+.form-group { margin-bottom: 16px; }
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: 5px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--paper);
+  transition: border-color 0.2s;
+  outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { border-color: var(--blue); }
+.form-group textarea { resize: vertical; min-height: 90px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.form-submit {
+  width: 100%;
+  background: var(--blue);
+  color: var(--white);
+  border: none;
+  padding: 13px;
+  border-radius: 5px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+  margin-top: 8px;
+}
+.form-submit:hover { background: var(--blue-light); }
+.form-note { font-size: 11px; color: var(--muted); text-align: center; margin-top: 10px; }
+
+/* ── FOOTER ── */
+footer {
+  background: #070f18;
+  padding: 24px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  color: rgba(255,255,255,0.6);
+}
+.footer-logo span { color: var(--blue); }
+.footer-text { font-size: 12px; color: rgba(255,255,255,0.3); }
+
+/* ── ANIMATIONS ── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  #hero { grid-template-columns: 1fr; gap: 40px; padding: 100px 20px 60px; }
+  .hero-right { display: none; }
+  .achievements-layout { grid-template-columns: 1fr; }
+  .contact-inner { grid-template-columns: 1fr; }
+  section { padding: 60px 20px; }
+  nav { padding: 0 20px; }
+  .nav-links { display: none; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Ayyaz <span>Haider</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#achievements">Track Record</a></li>
+    <li><a href="#modules">Modules</a></li>
+    <li><a href="#certifications">Certifications</a></li>
+    <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      Available for Remote Contracts
+    </div>
+    <h1 class="hero-title">
+      Senior SAP<br>
+      <em>Functional</em><br>
+      <span class="underline">Consultant</span>
+    </h1>
+    <p class="hero-desc">
+      17 years of hands-on SAP expertise across PM, MM, PS & HCM — with direct S/4HANA migration experience. I help enterprises modernize before the 2027 ECC deadline.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">→ Hire Me Now</a>
+      <a href="#achievements" class="btn-secondary">See Track Record</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">17<span>+</span></div>
+        <div class="hero-stat-label">Years SAP<br>Expertise</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">21<span>K</span></div>
+        <div class="hero-stat-label">Orders &<br>Transactions</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">15<span>+</span></div>
+        <div class="hero-stat-label">PS Projects<br>Delivered</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">30<span>+</span></div>
+        <div class="hero-stat-label">Years IT<br>Experience</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right fade-up">
+    <div class="floating-card fc-top">
+      <span class="fc-icon">🏆</span>
+      <div class="fc-text">
+        <strong>First NLM_PM Rollout</strong>
+        <span>PTCL Fleet Module, 2010</span>
+      </div>
+    </div>
+    <div class="hero-card-main">
+      <div class="hero-photo-wrap">
+        <div class="hero-photo">
+          <img src="http://ayyaz-haider.com/wp-content/uploads/2025/09/Ayyaz-1-300x300.jpeg" alt="Ayyaz Haider" onerror="this.style.display='none';this.parentElement.textContent='AH'">
+        </div>
+        <div class="hero-photo-info">
+          <h3>Ayyaz Haider</h3>
+          <p>Islamabad, Pakistan · Remote Worldwide</p>
+        </div>
+      </div>
+      <div class="avail-badge">
+        <span class="avail-dot"></span>
+        Available for New Contracts
+      </div>
+      <div class="module-list">
+        <div class="module-item">
+          <div class="module-icon">🔧</div>
+          <span class="module-name">SAP PM / EAM</span>
+          <span class="module-badge mb-hot">🔥 HOT</span>
+        </div>
+        <div class="module-item">
+          <div class="module-icon">📦</div>
+          <span class="module-name">SAP MM</span>
+          <span class="module-badge mb-s4">17 YRS</span>
+        </div>
+        <div class="module-item">
+          <div class="module-icon">📊</div>
+          <span class="module-name">SAP PS</span>
+          <span class="module-badge mb-s4">17 YRS</span>
+        </div>
+        <div class="module-item">
+          <div class="module-icon">🚀</div>
+          <span class="module-name">S/4HANA Migration</span>
+          <span class="module-badge mb-hot">🔥 URGENT</span>
+        </div>
+      </div>
+    </div>
+    <div class="floating-card fc-bottom">
+      <span class="fc-icon">✅</span>
+      <div class="fc-text">
+        <strong>S/4HANA Certified</strong>
+        <span>SAP PM Consultant · 2025</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENCY BANNER -->
+<div id="urgency">
+  <div class="urgency-inner">
+    <span class="urgency-icon">⚠️</span>
+    <div class="urgency-text">
+      <strong>SAP ECC Support Ends December 2027 — Is Your Migration Planned?</strong>
+      <p>~22,000 companies are still on ECC. The window for a smooth, well-planned migration is closing fast. I can help you migrate safely with zero data loss.</p>
+    </div>
+    <a href="#contact" class="urgency-pill">Let's Talk →</a>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+    <div class="section-label">What I Do</div>
+    <h2 class="section-title">SAP Consulting Services</h2>
+    <p class="section-desc">End-to-end functional consulting across the full SAP lifecycle — from implementation and configuration to migration and ongoing support.</p>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-emoji">🔧</div>
+        <div class="service-name">SAP PM / EAM Implementation</div>
+        <div class="service-desc">Full plant maintenance lifecycle setup — functional locations, equipment master, maintenance plans, work orders, preventive & corrective maintenance. Including fleet management (NLM_PM).</div>
+        <div class="service-tags">
+          <span class="stag">Work Orders</span><span class="stag">Fleet</span><span class="stag">Preventive Maintenance</span><span class="stag">Equipment Master</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-emoji">🚀</div>
+        <div class="service-name">ECC → S/4HANA Migration</div>
+        <div class="service-desc">Validated S/4HANA scenarios, CAPEX/OPEX testing, and data migration support. I bridge the gap between your ECC knowledge and your S/4HANA future with zero critical data loss.</div>
+        <div class="service-tags">
+          <span class="stag">Greenfield</span><span class="stag">Brownfield</span><span class="stag">Data Migration</span><span class="stag">EAM</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-emoji">📦</div>
+        <div class="service-name">SAP MM Procurement & Inventory</div>
+        <div class="service-desc">End-to-end Procure-to-Pay (P2P) cycle optimization, vendor management, GRN, SES, purchase requisitions, and inventory management. Proven at enterprise scale.</div>
+        <div class="service-tags">
+          <span class="stag">P2P</span><span class="stag">Vendor Mgmt</span><span class="stag">GRN/SES</span><span class="stag">Inventory</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-emoji">📊</div>
+        <div class="service-name">SAP PS Project Monitoring</div>
+        <div class="service-desc">WBS element setup, project capitalization, CAPEX/OPEX management, and project cost monitoring. Delivered 15+ diverse projects across HVAC, buildings, and vehicles.</div>
+        <div class="service-tags">
+          <span class="stag">WBS</span><span class="stag">CAPEX/OPEX</span><span class="stag">Capitalization</span><span class="stag">Monitoring</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-emoji">🩺</div>
+        <div class="service-name">SAP Health Check & Audit</div>
+        <div class="service-desc">A structured review of your current SAP PM/MM/PS setup — identifying gaps, inefficiencies, and migration risks. Delivered as a clear written report with prioritized recommendations.</div>
+        <div class="service-tags">
+          <span class="stag">Gap Analysis</span><span class="stag">Audit</span><span class="stag">Report</span><span class="stag">Fixed Price</span>
+        </div>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-emoji">🎓</div>
+        <div class="service-name">SAP User Training & Support</div>
+        <div class="service-desc">Practical, hands-on training for SAP PM, MM, and PS end users. Drawing from 17 years of operational experience supporting 45+ person teams in live enterprise environments.</div>
+        <div class="service-tags">
+          <span class="stag">End User Training</span><span class="stag">Documentation</span><span class="stag">Go-Live Support</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-label">Track Record</div>
+    <h2 class="section-title">Proven at Enterprise Scale</h2>
+    <p class="section-desc">30 years at PTCL — Pakistan's largest telecom — running SAP in production, day in, day out.</p>
+    <div class="achievements-layout">
+      <div class="achievement-list">
+        <div class="achievement-item fade-up">
+          <div class="ach-icon">🏆</div>
+          <div>
+            <div class="ach-title">First-Ever SAP NLM_PM Fleet Rollout at PTCL</div>
+            <div class="ach-desc">Successfully deployed the SAP Plant Maintenance Fleet Module (NLM_PM) for the first time in PTCL's history in 2010, transforming fleet operations across HQ.</div>
+          </div>
+        </div>
+        <div class="achievement-item fade-up">
+          <div class="ach-icon">📦</div>
+          <div>
+            <div class="ach-title">SAP MM Module Rollout — HR & Admin</div>
+            <div class="ach-desc">Implemented SAP Materials Management from scratch in the HR & Admin Department, enabling streamlined procurement and vendor payment operations.</div>
+          </div>
+        </div>
+        <div class="achievement-item fade-up">
+          <div class="ach-icon">🔬</div>
+          <div>
+            <div class="ach-title">S/4HANA CAPEX/OPEX Validation</div>
+            <div class="ach-desc">Directly tested and validated Admin CAPEX and OPEX scenarios for PTCL's S/4HANA implementation — ensuring accurate financial data migration.</div>
+          </div>
+        </div>
+        <div class="achievement-item fade-up">
+          <div class="ach-icon">📐</div>
+          <div>
+            <div class="ach-title">15+ Capital Projects in SAP PS</div>
+            <div class="ach-desc">Managed and monitored HVAC, buildings, vehicle, and infrastructure projects end-to-end through SAP Project Systems for HR & Admin Department.</div>
+          </div>
+        </div>
+      </div>
+      <div class="numbers-panel fade-up">
+        <div class="number-item">
+          <div class="number-big">21<span>K+</span></div>
+          <div class="number-label">Maintenance Orders, PRs,<br>POs, GRNs & SANs processed</div>
+        </div>
+        <div class="number-item">
+          <div class="number-big">17<span>+</span></div>
+          <div class="number-label">Years specializing<br>in SAP modules</div>
+        </div>
+        <div class="number-item">
+          <div class="number-big">15<span>+</span></div>
+          <div class="number-label">Capital projects<br>delivered in SAP PS</div>
+        </div>
+        <div class="number-item">
+          <div class="number-big">45<span>+</span></div>
+          <div class="number-label">Team members<br>supported daily</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section id="modules">
+  <div class="container">
+    <div class="section-label">Technical Depth</div>
+    <h2 class="section-title">Module Expertise</h2>
+    <p class="section-desc">Deep functional knowledge across four core SAP modules — not surface-level, but operational expertise built over 17 years.</p>
+    <div class="modules-grid">
+      <div class="module-card fade-up">
+        <div class="module-header">
+          <div class="module-abbr">PM</div>
+          <div class="module-full">Plant Maintenance / EAM</div>
+        </div>
+        <ul class="module-bullets">
+          <li>Functional location & equipment master setup</li>
+          <li>Maintenance order (MO) creation & management</li>
+          <li>Preventive & corrective maintenance planning</li>
+          <li>Fleet maintenance (NLM_PM module)</li>
+          <li>TECHO completion & reporting</li>
+          <li>S/4HANA EAM migration readiness</li>
+        </ul>
+      </div>
+      <div class="module-card fade-up">
+        <div class="module-header">
+          <div class="module-abbr">MM</div>
+          <div class="module-full">Materials Management</div>
+        </div>
+        <ul class="module-bullets">
+          <li>Purchase Requisition (PR) & Purchase Order (PO)</li>
+          <li>Goods Receipt Note (GRN) processing</li>
+          <li>Service Entry Sheet (SES) management</li>
+          <li>Procure-to-Pay (P2P) end-to-end</li>
+          <li>Vendor relationship & invoice management</li>
+          <li>Inventory & stock management</li>
+        </ul>
+      </div>
+      <div class="module-card fade-up">
+        <div class="module-header">
+          <div class="module-abbr">PS</div>
+          <div class="module-full">Project Systems</div>
+        </div>
+        <ul class="module-bullets">
+          <li>WBS element creation & structuring</li>
+          <li>Admin CAPEX & OPEX management</li>
+          <li>Business CAPEX project monitoring</li>
+          <li>Project capitalization & settlement</li>
+          <li>Cost planning & budget tracking</li>
+          <li>15+ diverse projects delivered</li>
+        </ul>
+      </div>
+      <div class="module-card fade-up">
+        <div class="module-header">
+          <div class="module-abbr">HCM</div>
+          <div class="module-full">Human Capital Management</div>
+        </div>
+        <ul class="module-bullets">
+          <li>Payroll operations support</li>
+          <li>HR/Admin department SAP implementation</li>
+          <li>User training & process documentation</li>
+          <li>System support for 45+ HR team members</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-label">Credentials</div>
+    <h2 class="section-title">Certifications & Training</h2>
+    <p class="section-desc">Continuously upgrading — including consultant-level SAP PM training completed in 2025 through an official SAP Business Partner.</p>
+    <div class="certs-grid">
+      <div class="cert-card fade-up">
+        <div class="cert-icon">🎓</div>
+        <div>
+          <div class="cert-name">SAP PM Consultant Level Training</div>
+          <div class="cert-issuer">DTS Lahore — Official SAP Business Partner</div>
+          <div class="cert-year">May – June 2025</div>
+        </div>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-icon">🎓</div>
+        <div>
+          <div class="cert-name">SAP PM Consultant Level Training</div>
+          <div class="cert-issuer">DTS Lahore — Official SAP Business Partner</div>
+          <div class="cert-year">March – April 2025</div>
+        </div>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-icon">🏅</div>
+        <div>
+          <div class="cert-name">SAP NLM_PM Fleet Maintenance</div>
+          <div class="cert-issuer">PTCL — Internal Certification</div>
+          <div class="cert-year">2009 – February 2025</div>
+        </div>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-icon">🏅</div>
+        <div>
+          <div class="cert-name">SAP HCM System User</div>
+          <div class="cert-issuer">PTCL — Internal Certification</div>
+          <div class="cert-year">April 2008</div>
+        </div>
+      </div>
+      <div class="cert-card fade-up">
+        <div class="cert-icon">🚀</div>
+        <div>
+          <div class="cert-name">ERP Project Implementation</div>
+          <div class="cert-issuer">PTCL — SAP ERP Rollout</div>
+          <div class="cert-year">2007 – 2009</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <div class="section-label" style="color:var(--gold)">Get In Touch</div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Whether you're planning an S/4HANA migration, need SAP PM/MM/PS support, or want a health check of your current setup — I'm available for remote contracts worldwide.</p>
+        <div class="contact-methods">
+          <a href="mailto:yazi73@gmail.com" class="contact-method">
+            <span class="cm-icon">✉️</span> yazi73@gmail.com
+          </a>
+          <a href="tel:+923215873665" class="contact-method">
+            <span class="cm-icon">📱</span> +92 321 5873665
+          </a>
+          <a href="https://www.linkedin.com/in/ayyaz-haider-178934350/" target="_blank" class="contact-method">
+            <span class="cm-icon">💼</span> LinkedIn Profile
+          </a>
+          <a href="https://wa.me/923215873665" target="_blank" class="contact-method">
+            <span class="cm-icon">💬</span> WhatsApp Me
+          </a>
+        </div>
+      </div>
+      <div class="contact-right fade-up">
+        <div class="contact-form">
+          <div class="form-title">Send a Project Inquiry</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Smith">
+            </div>
+            <div class="form-group">
+              <label>Company</label>
+              <input type="text" placeholder="Acme Corp">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="john@company.com">
+          </div>
+          <div class="form-group">
+            <label>SAP Module Needed</label>
+            <select>
+              <option value="">Select module...</option>
+              <option>SAP PM / EAM</option>
+              <option>ECC → S/4HANA Migration</option>
+              <option>SAP MM</option>
+              <option>SAP PS</option>
+              <option>SAP Health Check</option>
+              <option>Multiple Modules</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Project Details</label>
+            <textarea placeholder="Briefly describe your SAP project or challenge..."></textarea>
+          </div>
+          <button class="form-submit" onclick="alert('Thank you! Ayyaz will get back to you within 24 hours.')">Send Inquiry →</button>
+          <div class="form-note">⚡ Typical response within 24 hours · Remote worldwide</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Ayyaz <span>Haider</span></div>
+  <div class="footer-text">SAP PM · MM · PS · HCM · S/4HANA Migration Specialist · Islamabad, Pakistan</div>
+  <div class="footer-text">yazi73@gmail.com · +92 321 5873665</div>
+</footer>
+
+<script>
+// Fade-up on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
